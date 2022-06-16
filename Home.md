@@ -1,4 +1,4 @@
-資料來源：老師上課直播
+參考資料、維基百科：老師上課直播
 ## GCC
 程式語言編輯器，可支援C、C++、JAVA、GO等多種語言
 ## GDB
@@ -19,3 +19,9 @@ GCC的除錯工具
 對語法樹編譯、直譯<br>
 語彙層次：正規表達式(Regular Expression)<br>
 語意層次：上下文無關文法(Context-free Grammar)<br>
+## BNF
+用於表示上下文無關文法(Context-free Grammar)<br>
+## EBNF
+EBNF排除了BNF的一些缺陷:<br>
+1.BNF為自身使用了符號 (<, >, |, ::=)。當它們出現在要定義的語言中的時候，BNF 不得不加以修改或解釋的使用。<br>
+2.BNF語法在一行中只表示一個規則。
